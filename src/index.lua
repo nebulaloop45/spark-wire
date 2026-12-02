@@ -1,0 +1,2 @@
+-- spark-wire — minimal Lua helper module
+-- Author: @nebulaloop45
